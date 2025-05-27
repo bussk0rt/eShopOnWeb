@@ -9,7 +9,7 @@ env:
   LOCATION: northcentralus
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: feec0812-1578-4a1d-a3c7-4eef971e5b26
-  WEBAPP-NAME: eshoponweb-webapp-eshoponweb-webapp51691990
+  WEBAPP-NAME: eshoponweb-webapp51691990
 
 
 jobs:
